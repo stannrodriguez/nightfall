@@ -6,5 +6,6 @@ export default defineConfig({
   site: 'https://stannrodriguez.github.io',
   base: '/nightfall',
   output: 'static',
+  compressHTML: true,
   trailingSlash: 'ignore',
 });
